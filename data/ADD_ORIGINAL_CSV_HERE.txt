@@ -1,0 +1,4 @@
+Download the original marketing_campaign.csv from Kaggle:
+https://www.kaggle.com/datasets/imakash3011/customer-personality-analysis
+Place it here as data/marketing_campaign.csv (the original, not the cleaned copy).
+The Streamlit app also supports uploading the original file from the sidebar.
